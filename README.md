@@ -74,3 +74,13 @@ npx @dynonode/pr-guard-action docs/ public/
 - **24/7 HTTP-200 Out-of-Stock & Affiliate Tag Protection:** Catch silent out-of-stock product pages and stripped `?tag=` parameters via **[RevenueGuard 404 (`revenueguard.dynonode.com`)](https://revenueguard.dynonode.com/)**.
 
 *MIT License · Maintained by Toxic Dreams (d/b/a [DynoNode](https://dynonode.com), Dirk Boutsstraat 22, 5753 BD Deurne, NL · KvK 74716344 · VAT NL002407479B40).*
+
+<!-- DYNONODE-V6-GLOBAL-MESH -->
+---
+## Official MCP Registry, Free Live Scanners & Open Benchmarks (DynoNode v6.0)
+
+- **Official MCP Registry (`registry.modelcontextprotocol.io`):** `io.github.toxicdreamsnederland/dynonode-mcp` · `io.github.toxicdreamsnederland/sqlpulse-mcp` · `io.github.toxicdreamsnederland/dynonode-compliance-mcp` · `io.github.toxicdreamsnederland/dynonode-guard`
+- **Remote Streamable-HTTP MCP Endpoint (8 Tools, Zero Local Setup):** `https://pay.dynonode.com/mcp` ([Documentation](https://mcp.dynonode.com))
+- **10 Free Legal, WCAG 2.2 AA, EU AI Act & FinOps Scanners (EN · DE · FR · ES · NL):** [https://www.dynonode.com/tools/](https://www.dynonode.com/tools/)
+- **2026 Global Web Accessibility & AI-GEO Readiness Open Dataset (CC-BY-4.0):** [https://www.dynonode.com/stats/](https://www.dynonode.com/stats/)
+- **Crown-Jewel Engineering Labs:** [WCAG Sentinel](https://wcag.dynonode.com) · [EU AI Act Sentinel](https://aiact.dynonode.com) · [SQLPulse](https://sqlpulse.dynonode.com) · [TokenLedger](https://tokenledger.dynonode.com) · [RevenueGuard](https://revenueguard.dynonode.com) · [SupaLaunch](https://supalaunch.dynonode.com)
